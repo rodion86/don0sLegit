@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f2e9">
+  <title>don0s recode 5.5 — клиент для Minecraft 1.21.11 Fabric</title>
+  <meta name="description" content="don0s recode 5.5 — клиент для Minecraft 1.21.11 (Fabric). 87 модулей, своё меню, русская локализация.">
+  <meta property="og:title" content="don0s recode 5.5">
+  <meta property="og:description" content="Клиент для Minecraft 1.21.11 (Fabric). 87 модулей, Fly, русская локализация.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Forum&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css?v=quiet-4">
+</head>
+<body>
+
+<header class="header" id="header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#home" aria-label="don0s recode, главная">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 5 8 18l24 13 24-13L32 5Z" fill="#dcc28d"/>
+        <path d="M8 18v27l24 13V31L8 18Z" fill="#9a7438"/>
+        <path d="M56 18 32 31v27l24-13V18Z" fill="#6b4f25"/>
+        <path d="M32 17 19 24l13 7 13-7-13-7Z" fill="#fffcf6"/>
+      </svg>
+      <span>don<em>0</em>s <i>recode</i></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#home" data-nav="home">Главная</a>
+      <a href="#features" data-nav="features">Модули</a>
+      <a href="#download" data-nav="download">Скачать</a>
+      <a href="#faq" data-nav="faq">Помощь</a>
+    </nav>
+    <a class="header-cta" href="downloads/don0s-recode-5.5.jar" download>Скачать 5.5</a>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="home" class="page-section">
+    <div class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Minecraft 1.21.11 · Fabric</p>
+        <h1><span>don0s recode</span><em>5.5</em></h1>
+        <p class="hero-lead">
+          Клиент для Minecraft 1.21.11 на Fabric. 87 модулей, собственное меню
+          и полная русская локализация. KillAura не сбивает движение, Fly
+          работает в трёх режимах.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="downloads/don0s-recode-5.5.jar" download>Скачать 5.5</a>
+          <a class="btn btn-line" href="#features">Что внутри</a>
+        </div>
+        <ul class="hero-facts">
+          <li><b>87</b> модулей</li>
+          <li><b>5.5</b> версия</li>
+          <li><b>316 МБ</b> jar</li>
+          <li><b>RU</b> перевод</li>
+        </ul>
+      </div>
+
+      <div class="preview" aria-label="Пример меню клиента">
+        <div class="preview-window">
+          <div class="preview-bar">
+            <span class="preview-name">don0s recode <b>5.5</b></span>
+            <span class="preview-key">Right Shift</span>
+          </div>
+          <div class="preview-body">
+            <div class="preview-tabs" role="tablist" aria-label="Категории">
+              <button type="button" role="tab" aria-selected="true" data-tab="combat">Бой</button>
+              <button type="button" role="tab" aria-selected="false" data-tab="movement">Движение</button>
+              <button type="button" role="tab" aria-selected="false" data-tab="render">Рендер</button>
+              <button type="button" role="tab" aria-selected="false" data-tab="player">Игрок</button>
+              <button type="button" role="tab" aria-selected="false" data-tab="misc">Разное</button>
+            </div>
+            <div class="preview-list" id="previewList" role="tabpanel"></div>
+          </div>
+          <div class="preview-foot">
+            <span>87 модулей</span>
+            <span>5 категорий</span>
+            <span>RU</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rule" aria-hidden="true"></div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="wrap page-section section">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">Состав</p>
+        <h2>Модули</h2>
+      </div>
+      <p class="section-note">Шесть направлений сборки 5.5. Полный список открывается в меню клиента.</p>
+    </header>
+
+    <div class="feature-grid">
+      <article class="feature-item">
+        <span class="feature-num">01</span>
+        <h3>Бой</h3>
+        <p>KillAura с сохранением движения, восемью режимами вращения и увеличенным захватом цели, TriggerBot, AimAssistant, Criticals, Velocity, HitBoxes.</p>
+      </article>
+      <article class="feature-item">
+        <span class="feature-num">02</span>
+        <h3>Движение</h3>
+        <p>Fly «Пролёт» с режимами Motion, Glide и Vanilla, анти-кик. AutoSprint, KeepSprint, Timer, FreeCam, ShiftTAP.</p>
+      </article>
+      <article class="feature-item">
+        <span class="feature-num">03</span>
+        <h3>Рендер</h3>
+        <p>PlayerESP, MobESP, ItemESP, Nametags, TargetESP, MotionBlur, Shaders и другие визуальные модули.</p>
+      </article>
+      <article class="feature-item">
+        <span class="feature-num">04</span>
+        <h3>Игрок</h3>
+        <p>Avatar PNG — мини-аватар рядом с ником игроков, у которых включён мод. AutoTotem, AutoArmor, AutoEXP, ChestSorter, ItemScroller, ItemDropper.</p>
+      </article>
+      <article class="feature-item">
+        <span class="feature-num">05</span>
+        <h3>Разное</h3>
+        <p>Optimization, NoRender, FullBright, NameProtect, Panic для мгновенного сброса и редактируемый конфиг.</p>
+      </article>
+      <article class="feature-item">
+        <span class="feature-num">06</span>
+        <h3>Интерфейс</h3>
+        <p>Своё меню с поиском и категориями, настройка клавиш, профили конфига, русские названия модулей.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- DOWNLOAD -->
+  <section id="download" class="wrap page-section section">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">Сборка</p>
+        <h2>Скачать</h2>
+      </div>
+      <p class="section-note">Один jar-файл. Кроме Fabric Loader для 1.21.11 ничего не требуется.</p>
+    </header>
+
+    <div class="download-layout">
+      <div class="download-main">
+        <dl class="facts">
+          <div><dt>Файл</dt><dd>don0s-recode-5.5.jar</dd></div>
+          <div><dt>Версия</dt><dd>5.5</dd></div>
+          <div><dt>Minecraft</dt><dd>1.21.11 · Fabric</dd></div>
+          <div><dt>Размер</dt><dd>331 315 231 байт · 316 МБ</dd></div>
+          <div><dt>Модули</dt><dd>87 в 5 категориях</dd></div>
+          <div><dt>SHA-256</dt><dd><code class="hash" id="sha" title="261BA6C471EBC0B0BA744FD5AB2EA53C909655476BBA50FBAEA03B4236972D2D">261BA6C471EBC0B0BA744FD5AB2EA53C909655476BBA50FBAEA03B4236972D2D</code></dd></div>
+        </dl>
+        <div class="download-actions">
+          <a class="btn btn-gold" id="dlBtn" href="downloads/don0s-recode-5.5.jar" download>Скачать don0s-recode-5.5.jar</a>
+          <button class="btn btn-line" id="copySha" type="button">Скопировать SHA-256</button>
+        </div>
+        <p class="download-hint">Windows · Fabric Loader 0.20+ · Minecraft 1.21.11</p>
+      </div>
+
+      <aside class="download-aside">
+        <h3>Перед запуском</h3>
+        <ul>
+          <li>Установлен Fabric Loader на Minecraft 1.21.11.</li>
+          <li>Файл лежит в папке <code>mods</code>.</li>
+          <li>Меню открывается по <code>Right Shift</code>.</li>
+          <li>Конфиг хранится в <code>config/moglivisuals-offline</code>.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- INSTALL -->
+  <section id="install" class="wrap page-section section">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">Установка</p>
+        <h2>Четыре шага</h2>
+      </div>
+      <p class="section-note">От скачивания до входа в мир — около минуты.</p>
+    </header>
+
+    <ol class="steps">
+      <li>
+        <span>01</span>
+        <h3>Fabric Loader</h3>
+        <p>Установи Fabric Loader на профиль Minecraft 1.21.11.</p>
+      </li>
+      <li>
+        <span>02</span>
+        <h3>Папка mods</h3>
+        <p>В лаунчере открой папку игры и перейди в <code>mods</code>.</p>
+      </li>
+      <li>
+        <span>03</span>
+        <h3>Файл сборки</h3>
+        <p>Скопируй <code>don0s-recode-5.5.jar</code> в папку <code>mods</code>.</p>
+      </li>
+      <li>
+        <span>04</span>
+        <h3>Запуск</h3>
+        <p>Выбери профиль Fabric, зайди в игру и нажми <code>Right Shift</code>.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap page-section section">
+    <header class="section-head">
+      <div>
+        <p class="eyebrow">Помощь</p>
+        <h2>Вопросы</h2>
+      </div>
+      <p class="section-note">Коротко о версии, запуске, конфиге и меню.</p>
+    </header>
+
+    <div class="faq-list">
+      <details open>
+        <summary>Какая версия Minecraft нужна?</summary>
+        <p>Minecraft 1.21.11 и Fabric Loader. На других версиях клиент работать не будет.</p>
+      </details>
+      <details>
+        <summary>Нужны ли другие моды?</summary>
+        <p>Нет. Библиотеки и ресурсы уже внутри jar-файла.</p>
+      </details>
+      <details>
+        <summary>Как открыть меню?</summary>
+        <p>По умолчанию — правая Shift (<code>Right Shift</code>). Клавишу можно сменить в настройках клиента.</p>
+      </details>
+      <details>
+        <summary>Где лежит конфиг?</summary>
+        <p>В папке <code>config/moglivisuals-offline</code>. Профили переключаются прямо в игре.</p>
+      </details>
+      <details>
+        <summary>Что делает Panic-режим?</summary>
+        <p>Мгновенно выключает клиент, сбрасывает активные функции и возвращает ванильную картинку.</p>
+      </details>
+      <details>
+        <summary>Игра не запустилась — что проверить?</summary>
+        <p>Что выбран профиль Fabric и версия игры совпадает с 1.21.11. Других зависимостей нет.</p>
+      </details>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#home" aria-label="don0s recode">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 5 8 18l24 13 24-13L32 5Z" fill="#dcc28d"/>
+        <path d="M8 18v27l24 13V31L8 18Z" fill="#9a7438"/>
+        <path d="M56 18 32 31v27l24-13V18Z" fill="#6b4f25"/>
+        <path d="M32 17 19 24l13 7 13-7-13-7Z" fill="#fffcf6"/>
+      </svg>
+      <span>don<em>0</em>s <i>recode</i></span>
+    </a>
+    <nav class="footer-nav" aria-label="Навигация в подвале">
+      <a href="#features">Модули</a>
+      <a href="#download">Скачать</a>
+      <a href="#install">Установка</a>
+      <a href="#faq">Помощь</a>
+    </nav>
+    <p class="footer-copy">Minecraft 1.21.11 · Fabric · 5.5 · © 2026 don0s recode</p>
+  </div>
+</footer>
+
+<script src="assets/app.js?v=quiet-6"></script>
+</body>
+</html>
