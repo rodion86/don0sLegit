@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const SHA = "261BA6C471EBC0B0BA744FD5AB2EA53C909655476BBA50FBAEA03B4236972D2D";
+  const SHA = "50E619931F5F6AA1D67E6F7FCF79525CB3F924AD820CA7585FB970D98F1A0C3F";
 
   const header = document.getElementById("header");
   const onScroll = () => header.classList.toggle("is-scrolled", window.scrollY > 12);
@@ -26,7 +26,7 @@
   /* client menu preview */
   const modules = {
     combat: [
-      ["KillAura", "8 ротаций, захват цели 3.35", true],
+      ["KillAura", "8 ротаций, обходы HolyWorld", true],
       ["TriggerBot", "Удар в момент наводки", true],
       ["AimAssistant", "Плавная помощь прицелу", true],
       ["Velocity", "Контроль отбрасывания", true],
